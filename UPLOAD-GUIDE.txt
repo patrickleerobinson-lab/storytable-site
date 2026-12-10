@@ -1,4 +1,4 @@
-STORYTABLE WEBSITE UPDATE — 1.0 RELEASE CANDIDATE
+STORYTABLE WEBSITE UPDATE — ORIGINAL DESIGN RESTORED
 Prepared December 10, 2026
 
 Website: https://patrickleerobinson-lab.github.io/storytable-site/
@@ -26,9 +26,12 @@ Old unused assets may remain; no deletions are needed.
 No deployment has been performed automatically.
 
 INCLUDED
-- Updated responsive homepage with the complete current feature overview.
+- Original full-width hero, layout, typography, colors and spacing restored.
+- Updated feature information in the original three-column article style.
+- Original atmospheric hero artwork retained; new RPG icon throughout.
 - Matching privacy page covering current app behavior.
-- New RPG book-and-d20 icon (512 x 512) and banner (2400 x 500).
+- New RPG book-and-d20 icon (512 x 512).
+- New RPG banner (2400 x 500) used for social/link previews.
 - Current app preview with example characters/messages, captured from the
   app using a test transport. It is a demonstration, not a live Root session.
 - Mobile layout, keyboard focus styles and reduced-motion support.
