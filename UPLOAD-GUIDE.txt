@@ -1,0 +1,42 @@
+STORYTABLE WEBSITE UPDATE — 1.0 RELEASE CANDIDATE
+Prepared December 10, 2026
+
+Website: https://patrickleerobinson-lab.github.io/storytable-site/
+Repository: https://github.com/patrickleerobinson-lab/storytable-site
+
+1. Extract this ZIP to a new folder.
+2. Open the repository above in your browser and sign in.
+3. On the Code tab, choose Add file > Upload files.
+4. Drag these items FROM INSIDE the extracted folder into GitHub:
+   index.html
+   privacy.html
+   styles.css
+   assets (the whole folder)
+   .nojekyll (optional; if hidden, you can leave it out)
+   Do not drag the enclosing folder or this guide.
+5. Enter: Update StoryTable website for 1.0 release candidate
+6. Commit changes to the branch used for your GitHub Pages site.
+7. Wait for the Pages deployment to complete under Actions.
+8. Open the website and press Ctrl+F5 to refresh cached files.
+
+Upload all three page/style files and the assets folder together.
+The site is self-contained and needs no build tools or dependencies.
+The existing repository name, Pages URL and privacy URL stay the same.
+Old unused assets may remain; no deletions are needed.
+No deployment has been performed automatically.
+
+INCLUDED
+- Updated responsive homepage with the complete current feature overview.
+- Matching privacy page covering current app behavior.
+- New RPG book-and-d20 icon (512 x 512) and banner (2400 x 500).
+- Current app preview with example characters/messages, captured from the
+  app using a test transport. It is a demonstration, not a live Root session.
+- Mobile layout, keyboard focus styles and reduced-motion support.
+- Updated favicon and social-sharing metadata.
+
+ACCURACY NOTES
+- 1.0 is presented as a release candidate undergoing multiplayer testing.
+- No unsupported Windows file drop or clipboard-image upload claim.
+- No universal game-system import claim; D&D5e imports are supported today.
+- No installation link is guessed; visitors get instructions for Root.
+- These are website files, not an app package. No app update is required.

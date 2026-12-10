@@ -1,0 +1,6 @@
+Before publicly releasing StoryTable 0.4.4, open the existing storytable-site
+GitHub repository. Choose Add file > Upload files. Upload index.html and
+privacy.html from THIS folder and commit them to main. This replaces the
+old wording about Beyond imports without changing URLs or images.
+Do not upload this enclosing Website-Update folder itself.
+No new repository or GitHub Pages setup is needed.
