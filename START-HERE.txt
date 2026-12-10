@@ -1,0 +1,65 @@
+STORYTABLE WEBSITE AND ROOT STORE ASSETS
+Prepared December 9, 2026
+
+This is the website package, not an update to your installed Root app.
+No npm, PowerShell, development token, or app ID is needed for this website.
+
+PREVIEW ON YOUR COMPUTER
+1. Extract this ZIP (right-click > Extract All).
+2. Double-click index.html to view the home page.
+3. Click Privacy to view privacy.html.
+
+WHERE SCHEDULER WAS PREPARED
+GitHub repository: https://github.com/patrickleerobinson-lab/scheduler-site
+StoryTable should get its own repository so Scheduler stays separate.
+
+PUBLISH STORYTABLE WITH GITHUB PAGES
+1. Sign in to GitHub using the same account as Scheduler.
+2. Click + (top right), then New repository.
+3. Owner: patrickleerobinson-lab. Repository name: storytable-site.
+4. Choose Public. Turn on Add README. Click Create repository.
+5. On the repository Code tab, choose Add file > Upload files.
+6. Open the EXTRACTED website folder on your computer.
+7. Drag index.html, privacy.html, styles.css, the assets folder, and the
+   release-assets folder into the GitHub upload area. Drag the actual folders
+   from File Explorer, not the ZIP and not an extra outer folder.
+   index.html must appear directly at the repository root.
+   You can also upload START-HERE.txt and STORE-LISTING.md if wanted.
+8. Click Commit changes (use the main branch).
+9. Open Settings > Pages in that repository.
+10. Source: Deploy from a branch. Branch: main. Folder: / (root). Save.
+11. Wait for GitHub to finish deploying; it may take up to 10 minutes.
+12. Open the live page link shown in Settings > Pages. Test Privacy there.
+
+EXPECTED ADDRESSES AFTER SUCCESSFUL PUBLICATION
+Home: https://patrickleerobinson-lab.github.io/storytable-site/
+Privacy: https://patrickleerobinson-lab.github.io/storytable-site/privacy.html
+These are planned addresses, not proof that the website is already online.
+If your GitHub owner or repository name differs, use the URL GitHub supplies.
+
+ROOT DEVELOPER PORTAL
+Open the existing StoryTable/DiceRoller project's Listing tab.
+Keep the same Root project and app ID.
+Use these files from the release-assets folder:
+- Icon: storytable-icon-512.png (512 x 512)
+- Banner: storytable-banner-2400x500.png (2400 x 500)
+- Gallery: storytable-screenshot-1920x1080.png (1920 x 1080)
+- Category: Tools
+- Description: copy the text in STORE-LISTING.md
+- Privacy policy URL: use the LIVE privacy.html URL after checking it opens.
+Select Save changes.
+The registered DiceRoller name may remain visible until the first public release.
+
+UPDATING THE WEBSITE LATER
+Upload revised files to this SAME storytable-site repository and commit them.
+GitHub Pages redeploys automatically. The URLs stay the same.
+Keep the privacy page current if the app's data handling changes.
+
+ABOUT THE PACKAGE
+- Static HTML/CSS; no build step or external fonts.
+- No analytics, account login, or tracking scripts added to the website.
+- Homepage screenshot is the actual app with fictional demonstration content.
+- Fantasy artwork generated for this website; illustration prompt retained
+  in ARTWORK-NOTES.txt.
+- Privacy statement describes the current pre-release app's behavior.
+- Developer/support: Patrick Robinson, patrickleerobinson@gmail.com.

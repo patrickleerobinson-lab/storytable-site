@@ -1,0 +1,19 @@
+StoryTable fantasy artwork
+Created with the built-in image generation tool for this website.
+Prompt:
+Use case: ads-marketing. Create a cinematic wide landscape fantasy tabletop
+still life for StoryTable, a tabletop roleplaying companion website. No text
+or logos. Beautiful dark walnut table, open weathered adventure journal with
+indistinct handwritten marks, a handful of cobalt blue polyhedral dice,
+antique compass, subtle parchment map and brass lantern. Warm amber
+candlelight meeting deep midnight navy shadows. Sophisticated realistic
+painterly rendering, inviting rather than grim. Wide horizontal composition
+approximately 3:2; objects to the right and along lower edges, left upper
+half mostly quiet dark negative space for website typography. No people,
+no characters, no readable words, no interface, no watermark. The image will
+be used as a website hero and cropped into a very wide banner.
+
+Banner derived by cropping the artwork and adding the established StoryTable
+mark, name, and tagline in the central safe region.
+Icon exported from the established four-point blue app mark.
+Screenshot captured from the actual app using fictional example content.
